@@ -1,6 +1,6 @@
 # Aayushi Shah — Portfolio
 
-A fully static, frontend-only personal portfolio of **Aayushi Shah** — IT Engineering student at SVIT Vasad, Frontend Developer Intern at Absolute Web Pvt. Limited, and aspiring data/AI engineer.
+A fully static, frontend-only personal portfolio of **Aayushi Shah** — BE Information Technology graduate (9.6 CGPA) from SVIT Vasad, Frontend & Full-Stack Intern at Absolute Web Pvt. Limited and NeuroWeb Solutions (Frappe LMS), and aspiring data/AI engineer.
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
@@ -13,7 +13,7 @@ A fully static, frontend-only personal portfolio of **Aayushi Shah** — IT Engi
 
 - **Hero + intro** with typed roles, gradient headline, and social links
 - **About** — background and full education history (SVIT Vasad, HSC, SSC)
-- **Experience** — timeline of internship and hackathons (Absolute Web Pvt. Limited, GDG Solutions Challenge, MECIA Hacks)
+- **Experience** — timeline of internships and hackathons (NeuroWeb Solutions — Frappe LMS, Absolute Web Pvt. Limited, GDG Solutions Challenge, MECIA Hacks)
 - **Skills** — frontend, programming & data, tools, platforms, and soft skills
 - **Projects** — filterable project cards (AgriBotX, Pixel Wings, Elevate Ventures, IPL Analysis, Elevate-Ventures-Form, WD) rendered from `assets/projects.js`
 - **Contact** — copy-email button and a frontend-only mailto contact form
