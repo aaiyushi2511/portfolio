@@ -110,7 +110,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
             }
         }
 
-        const texts = ["IT Engineering Student", "Frontend Developer Intern", "HTML • CSS • Bootstrap • Python", "Data Analysis & AI/ML Explorer", "Builder of Web Projects"];
+        const texts = ["BE IT Engineer · 9.6 CGPA", "Frontend Developer Intern", "Full-Stack LMS Developer (Frappe)", "HTML • CSS • Bootstrap • Python", "Data Analysis & AI/ML Explorer"];
         let count = 0; let index = 0; let currentText = ""; let letter = "";
 
         (function type() {
@@ -139,7 +139,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
                     const updateCounter = (now) => {
                         const progress = Math.min((now - startTime) / duration, 1);
                         const eased = 1 - Math.pow(1 - progress, 2);
-                        counter.innerText = Math.round(target * eased);
+                        counter.innerText = Number.isInteger(target) ? Math.round(target * eased) : (target * eased).toFixed(1);
                         if (progress < 1) {
                             requestAnimationFrame(updateCounter);
                         } else {
@@ -448,18 +448,18 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
                 };
             }
             let reply;
-            if (/contact|email|reach|hire|intern/.test(q)) {
+            if (/contact|email|reach|hire/.test(q)) {
                 reply = "You can reach Aayushi at **mpaayushishah001060@gmail.com** or through the contact form on this page. She is open to internships and collaborations.";
             } else if (/education|college|svit|hsc|ssc|study|degree|be\b/.test(q)) {
-                reply = "Aayushi is pursuing **BE in Information Technology at SVIT Vasad (2022–2026)**. She completed HSC (Science) at Phoenix Concept School, Vadodara (76%, PR 84.95) and SSC at Auxilium Convent School, Vadodara (86%, PR 98.94).";
-            } else if (/experience|intern|absolute|hackathon|gdg|mecia/.test(q)) {
-                reply = "**Experience:**\n- Frontend Developer Intern at **Absolute Web Pvt. Limited** (July 2025)\n- **Solutions Challenge** hackathon by GDG (Jan–June 2025)\n- **MECIA Hacks** at SVIT Vasad (5–6 Sept 2024)";
+                reply = "Aayushi **completed BE in Information Technology at SVIT Vasad (2022–2026) with 9.6 CGPA**. She also completed HSC (Science) at Phoenix Concept School, Vadodara (76%, PR 84.95) and SSC at Auxilium Convent School, Vadodara (86%, PR 98.94).";
+            } else if (/experience|intern|absolute|neuroweb|frappe|lms|hackathon|gdg|mecia/.test(q)) {
+                reply = "**Experience:**\n- **Intern at NeuroWeb Solutions, Vadodara** (8th Semester, Subject 3180701) — designed, developed & deployed a full-stack **Learning Management System on Frappe Framework** with custom DocTypes, student verification workflow, 6 custom web pages, fetch() REST API with X-Frappe-CSRF-Token, 7 Chart.js charts, 4 Query & Script Reports and KPI Number Cards on Frappe Bench (lms.localhost).\n- Frontend Developer Intern at **Absolute Web Pvt. Limited** (July 2025)\n- **Solutions Challenge** hackathon by GDG (Jan–June 2025)\n- **MECIA Hacks** at SVIT Vasad (5–6 Sept 2024)";
             } else if (/skill|tech|stack|python|html|css|bootstrap|power bi|sql/.test(q)) {
-                reply = "**Technical skills:** HTML, CSS, Bootstrap, JavaScript (Basics), Python (Basics), SQL (Basics), Django (Basics), Power BI, MySQL, pandas, NumPy, Matplotlib, Seaborn, Git & GitHub.\n\n**Soft skills:** Time Management, Multi-Tasking, Team Work, Problem Solving, Critical Thinking, Adaptability.";
+                reply = "**Technical skills:** HTML, CSS, Bootstrap, JavaScript (Basics), Python (Basics), SQL (Basics), Django (Basics), **Frappe Framework**, **Chart.js**, REST APIs, Power BI, MySQL, pandas, NumPy, Matplotlib, Seaborn, Git & GitHub.\n\n**Soft skills:** Time Management, Multi-Tasking, Team Work, Problem Solving, Critical Thinking, Adaptability.";
             } else if (/project|agri|pixel|ipl|elevate|wd/.test(q)) {
                 reply = "**Featured projects:**\n- **AgriBotX** — weather detection, real-time crop prices, AI chatbot, crop photo scanner\n- **Pixel Wings** — retro pixel-art game with Pygame & MySQL\n- **Elevate Ventures** — event platform with React.js, TypeScript, Firebase & Vercel\n- **IPL Analysis** — Python data analysis of player rankings & match trends\n- Plus GitHub repos: Elevate-Ventures, Elevate-Ventures-Form & WD";
             } else if (/about|who|intro|hello|hi/.test(q)) {
-                reply = "Hi! I'm **Aayushi Shah**, an IT Engineering student at SVIT Vasad and Frontend Developer Intern at Absolute Web Pvt. Limited. I enjoy building responsive web interfaces and exploring data analysis and AI/ML.";
+                reply = "Hi! I'm **Aayushi Shah**, a BE IT Engineering graduate (9.6 CGPA) from SVIT Vasad and Frontend/Full-Stack Intern at Absolute Web Pvt. Limited and NeuroWeb Solutions. I enjoy building responsive web interfaces, Frappe-based systems and exploring data analysis and AI/ML.";
             } else {
                 reply = "I'm Aayushi's portfolio assistant 🤖. Ask me about **her skills, education, experience, projects**, or **how to contact her** — or use the contact form to send a message directly.";
             }
