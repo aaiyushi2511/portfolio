@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aaiyushi2511.github.io/portfolio/sitemap.xml
